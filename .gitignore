@@ -1,0 +1,26 @@
+# Ignore environment files
+.env
+.env.*    # ignore other env variants
+
+# Composer dependencies
+/vendor/
+
+# PHPStorm / IDE files
+.idea/
+*.iml
+*.phpstorm.meta.php
+
+# VS Code files
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and cache
+*.log
+/cache/
+*.tmp
+
+# PHPUnit / test results
+/phpunit.result.cache
